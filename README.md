@@ -16,10 +16,10 @@
 
 | Project | What it is | Open |
 | :-- | :-- | :-- |
-| **Foodie vs Foodpanda** | Why Foodie costs more than Foodpanda, and a plan to fix it, with a clickable before-and-after prototype | [Live](https://himelpaul.github.io/foodie-vs-foodpanda/) · [Code](https://github.com/himelpaul/foodie-vs-foodpanda) |
+| **Foodie vs Foodpanda** | Why Foodie costs more than Foodpanda, and a plan to fix it, with a clickable before-and-after prototype | [Live](https://himelpaul.github.io/foodie-vs-foodpanda/)&nbsp;·&nbsp;[Code](https://github.com/himelpaul/foodie-vs-foodpanda) |
 | **AI-Driven Mental Health Support System** | A chatbot that runs on your own computer: Llama 3.2 1B, fine-tuned with QLoRA, with RAG and a crisis check | [Code](https://github.com/himelpaul/Leveraging-Large-Language-Models-and-Deep-Learning-for-AI-Driven-Mental-Health-Support-System) |
-| **QuickHire** | A job board for Bangladesh that shows pay and closing date before you open a job | [Live](https://quickhire-jobs.vercel.app) · [Code](https://github.com/himelpaul/QuickHire) |
-| **Rolecall** | Send a notice to the roles that need it, and see who has read it | [Live](https://himelpaul.github.io/Rolecall/) · [Code](https://github.com/himelpaul/Rolecall) |
+| **QuickHire** | A job board for Bangladesh that shows pay and closing date before you open a job | [Live](https://quickhire-jobs.vercel.app)&nbsp;·&nbsp;[Code](https://github.com/himelpaul/QuickHire) |
+| **Rolecall** | Send a notice to the roles that need it, and see who has read it | [Live](https://himelpaul.github.io/Rolecall/)&nbsp;·&nbsp;[Code](https://github.com/himelpaul/Rolecall) |
 | **Rexes Lab** | A website with AI, art and travel pages, plus sign-up and login | [Code](https://github.com/himelpaul/Rexes-Lab) |
 | **MyMed** | A desktop app that finds a medicine in nearby pharmacies, with a view for shopkeepers | [Code](https://github.com/himelpaul/MyMed) |
 | **CipherX** | Encrypts a text file in three steps and shows each one on screen | [Code](https://github.com/himelpaul/CipherX) |
@@ -28,13 +28,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,js,ts,cpp,java,react,nextjs,tailwind,html,css,nodejs&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,java,react,nextjs,tailwind,html,css,nodejs&theme=light" alt="Python, JavaScript, TypeScript, C++, Java, React, Next.js, Tailwind CSS, HTML, CSS, Node.js" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Ccpp%2Cjava%2Creact%2Cnextjs%2Ctailwind%2Chtml%2Ccss%2Cnodejs&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Ccpp%2Cjava%2Creact%2Cnextjs%2Ctailwind%2Chtml%2Ccss%2Cnodejs&theme=light" alt="Python, JavaScript, TypeScript, C++, Java, React, Next.js, Tailwind CSS, HTML, CSS, Node.js" />
   </picture>
   <br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,pytorch,git,github,linux,figma,notion&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,pytorch,git,github,linux,figma,notion&theme=light" alt="PostgreSQL, MySQL, MongoDB, PyTorch, Git, GitHub, Linux, Figma, Notion" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Cmongodb%2Cpytorch%2Cgit%2Cgithub%2Clinux%2Cfigma%2Cnotion&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=postgres%2Cmysql%2Cmongodb%2Cpytorch%2Cgit%2Cgithub%2Clinux%2Cfigma%2Cnotion&theme=light" alt="PostgreSQL, MySQL, MongoDB, PyTorch, Git, GitHub, Linux, Figma, Notion" />
   </picture>
 </p>
 
