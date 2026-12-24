@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="210" viewBox="0 0 800 210" role="img" aria-label="Himel Paul on GitHub: 114 contributions this past year, 1 day current streak, 3 days longest streak, 15 public projects. Most used languages: Python, HTML, JavaScript, CSS, Java, TypeScript." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="210" viewBox="0 0 800 210" role="img" aria-label="Himel Paul on GitHub: 114 contributions this past year, 0 days current streak, 3 days longest streak, 15 public projects. Most used languages: Python, HTML, JavaScript, CSS, Java, TypeScript." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
   <rect x="0.5" y="0.5" width="799" height="209" rx="16" fill="#ffffff" stroke="#d1d9e0"/>
   <text x="32" y="66" font-size="32" font-weight="600" fill="#1f2328">114</text>
   <text x="32" y="90" font-size="13" fill="#59636e">contributions this past year</text>
-  <text x="216" y="66" font-size="32" font-weight="600" fill="#1f2328">1</text>
-  <text x="216" y="90" font-size="13" fill="#59636e">day current streak</text>
+  <text x="216" y="66" font-size="32" font-weight="600" fill="#1f2328">0</text>
+  <text x="216" y="90" font-size="13" fill="#59636e">days current streak</text>
   <text x="400" y="66" font-size="32" font-weight="600" fill="#1f2328">3</text>
   <text x="400" y="90" font-size="13" fill="#59636e">days longest streak</text>
   <text x="584" y="66" font-size="32" font-weight="600" fill="#1f2328">15</text>
   <text x="584" y="90" font-size="13" fill="#59636e">public projects</text>
   <clipPath id="b"><rect x="32" y="122" width="736" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#b)"><rect x="32" y="122" width="736" height="10" fill="#eff2f5"/><rect x="32.0" y="122" width="196.4" height="10" fill="#3572A5"/><rect x="228.4" y="122" width="188.3" height="10" fill="#e34c26"/><rect x="416.7" y="122" width="126.8" height="10" fill="#f1e05a"/><rect x="543.5" y="122" width="100.2" height="10" fill="#663399"/><rect x="643.7" y="122" width="56.3" height="10" fill="#b07219"/><rect x="700.0" y="122" width="41.8" height="10" fill="#3178c6"/></g>
+  <g clip-path="url(#b)"><rect x="32" y="122" width="736" height="10" fill="#eff2f5"/><rect x="32.0" y="122" width="193.4" height="10" fill="#3572A5"/><rect x="225.4" y="122" width="187.3" height="10" fill="#e34c26"/><rect x="412.7" y="122" width="130.8" height="10" fill="#f1e05a"/><rect x="543.5" y="122" width="102.1" height="10" fill="#663399"/><rect x="645.6" y="122" width="55.5" height="10" fill="#b07219"/><rect x="701.1" y="122" width="41.1" height="10" fill="#3178c6"/></g>
   <circle cx="37" cy="160" r="5" fill="#3572A5"/>
   <text x="48" y="164.5" font-size="13" font-weight="600" fill="#1f2328">Python</text>
-  <text x="48" y="182" font-size="12" fill="#59636e">26.7%</text>
+  <text x="48" y="182" font-size="12" fill="#59636e">26.3%</text>
   <circle cx="159.66666666666669" cy="160" r="5" fill="#e34c26"/>
   <text x="170.66666666666669" y="164.5" font-size="13" font-weight="600" fill="#1f2328">HTML</text>
-  <text x="170.66666666666669" y="182" font-size="12" fill="#59636e">25.6%</text>
+  <text x="170.66666666666669" y="182" font-size="12" fill="#59636e">25.4%</text>
   <circle cx="282.33333333333337" cy="160" r="5" fill="#f1e05a"/>
   <text x="293.33333333333337" y="164.5" font-size="13" font-weight="600" fill="#1f2328">JavaScript</text>
-  <text x="293.33333333333337" y="182" font-size="12" fill="#59636e">17.2%</text>
+  <text x="293.33333333333337" y="182" font-size="12" fill="#59636e">17.8%</text>
   <circle cx="405" cy="160" r="5" fill="#663399"/>
   <text x="416" y="164.5" font-size="13" font-weight="600" fill="#1f2328">CSS</text>
-  <text x="416" y="182" font-size="12" fill="#59636e">13.6%</text>
+  <text x="416" y="182" font-size="12" fill="#59636e">13.9%</text>
   <circle cx="527.6666666666667" cy="160" r="5" fill="#b07219"/>
   <text x="538.6666666666667" y="164.5" font-size="13" font-weight="600" fill="#1f2328">Java</text>
-  <text x="538.6666666666667" y="182" font-size="12" fill="#59636e">7.7%</text>
+  <text x="538.6666666666667" y="182" font-size="12" fill="#59636e">7.5%</text>
   <circle cx="650.3333333333334" cy="160" r="5" fill="#3178c6"/>
   <text x="661.3333333333334" y="164.5" font-size="13" font-weight="600" fill="#1f2328">TypeScript</text>
-  <text x="661.3333333333334" y="182" font-size="12" fill="#59636e">5.7%</text>
+  <text x="661.3333333333334" y="182" font-size="12" fill="#59636e">5.6%</text>
 </svg>
